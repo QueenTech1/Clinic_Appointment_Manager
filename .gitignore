@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+admin.json
+clinic_data.json
+clinic_data.json.tmp
+audit.log
