@@ -1,6 +1,6 @@
 # Clinic Appointment Manager
 
-**Course:** CETU3-BCS 3203 – Python Programming  
+**Course:**  Python Programming  
 **Institution:** Olivia University  
 **Project:** Module 12.9 – Clinic Appointment Manager  
 **Language:** Python 3
@@ -48,6 +48,13 @@ Runtime files are created automatically:
 
 ## 5. Installation and running
 
+Step 1: Download the project
+1. Open the GitHub repository: https://github.com/QueenTech1/Clinic_Appointment_Manager
+2. Click the green Code button.
+3. Select Download ZIP.
+4. Extract the downloaded ZIP file.
+
+Step 2: Open the project
 1. Extract the project folder.
 2. Open the folder in Visual Studio Code.
 3. Open the VS Code terminal in the project folder.
