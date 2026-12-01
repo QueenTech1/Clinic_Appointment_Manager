@@ -129,8 +129,8 @@ The tests cover patient validation, duplicate records, appointment booking, doct
 
 ## 11. Author
 
-Student name: __________________________  
-Registration number: ____________________  
-Course: BCS 3203 – Python Programming  
+Students name: MWAMIKAZI Antoinette & HAKIZIMANA Sheilla  
+Registration number: OUB/BSEN/2024/0031 & OUB/BSEN/2024/0028  
+Course: Python Programming  
 Institution: Olivia University  
-Date: _________________________________
+Date: 1st/December/2026
